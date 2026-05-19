@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1779156516784,
+    "alunoId": 1779156497169,
+    "alunoNome": "Benvindo",
+    "disciplina": "Matemática",
+    "data": "2026-05-19T02:08:36.770Z",
+    "status": "FALTA"
+  },
+  {
+    "id": 1779157168350,
+    "alunoId": 1779156497169,
+    "alunoNome": "Benvindo",
+    "disciplina": "matematica",
+    "data": "2026-05-19T02:19:28.310Z",
+    "status": "PRESENTE"
+  },
+  {
+    "id": 1779157542365,
+    "alunoId": 1779157525861,
+    "alunoNome": "João ",
+    "disciplina": "Matemática",
+    "data": "2026-05-19T02:25:42.359Z",
+    "status": "FALTA"
+  }
+]
